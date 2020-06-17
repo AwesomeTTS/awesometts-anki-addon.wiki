@@ -19,7 +19,7 @@ With the vast number of services available in AwesomeTTS, it's hard to choose be
 
 **Use Oxford, Cambridge, Collins, Yandex, Youdao**
 
-# [Free] Pronunciation for full sentences, Asia languages
+# [Free] Pronunciation for full sentences, Asian languages
 * For Japanese, Korean, Thai
 
 **Try Naver Translate, Oddcast Youdao**
