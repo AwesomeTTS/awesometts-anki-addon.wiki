@@ -1,15 +1,15 @@
-# High Quality API-based Services
+# ✅ High Quality API-based Services
 The following services are expected to function at all times and have automated tests
 * Google Cloud Text to Speech
 * Microsoft Azure
-# Services which are known to work and have automated tests
+# ✅ Services which are known to work and have automated tests
 * Naver Translate (English, Japanese, Korean)
 * Youdao (English, Japanese)
 * Oxford (English)
 * Cambridge (British English, US English)
 * Oddcast (English, Thai)
 * Yandex (British Engish. note: spanish is broken)
-# Services which are currently not working
+# ⛔ Services which are currently not working
 If you require these services to be fixed, please comment on the associated issues.
 * Baidu (https://github.com/AwesomeTTS/awesometts-anki-addon/issues/11)
 * Duden (https://github.com/AwesomeTTS/awesometts-anki-addon/issues/99)
