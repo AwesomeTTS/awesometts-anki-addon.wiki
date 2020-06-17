@@ -2,6 +2,7 @@
 The following services are expected to function at all times and have automated tests
 * Google Cloud Text to Speech
 * Microsoft Azure
+* Forvo
 # ✅ Services which are known to work and have automated tests
 * Naver Translate (English, Japanese, Korean)
 * Youdao (English, Japanese)
