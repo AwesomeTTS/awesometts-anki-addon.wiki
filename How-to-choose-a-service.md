@@ -17,7 +17,7 @@ With the vast number of services available in AwesomeTTS, it's hard to choose be
 # [Free] Pronunciation for single words, English only
 * You only need pronunciation for single English words
 
-**Use Oxford, Cambridge, Yandex, Youdao**
+**Use Oxford, Cambridge, Collins, Yandex, Youdao**
 
 # [Free] Pronunciation for full sentences, Asia languages
 * For Japanese, Korean, Thai
