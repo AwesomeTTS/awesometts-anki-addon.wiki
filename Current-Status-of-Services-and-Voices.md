@@ -8,6 +8,7 @@ The following services are expected to function at all times and have automated 
 * Youdao (English, Japanese)
 * Oxford (English)
 * Cambridge (British English, US English)
+* Collins (English, French)
 * Oddcast (English, Thai)
 * Yandex (British Engish. note: spanish is broken)
 # ⛔ Services which are currently not working
