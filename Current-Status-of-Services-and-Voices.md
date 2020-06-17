@@ -10,7 +10,7 @@ The following services are expected to function at all times and have automated 
 * Oddcast (English, Thai)
 * Yandex (British Engish. note: spanish is broken)
 # ⛔ Services which are currently not working
-If you require these services to be fixed, please comment on the associated issues.
+If you require these services to be fixed, please comment on the associated issues. If you find that another service is broken, please open an issue: https://github.com/AwesomeTTS/awesometts-anki-addon/issues
 * Baidu (https://github.com/AwesomeTTS/awesometts-anki-addon/issues/11)
 * Duden (https://github.com/AwesomeTTS/awesometts-anki-addon/issues/99)
 * ImTranslator (https://github.com/AwesomeTTS/awesometts-anki-addon/issues/94)
