@@ -22,4 +22,4 @@ With the vast number of services available in AwesomeTTS, it's hard to choose be
 # [Free] Pronunciation for full sentences, Asian languages
 * For Japanese, Korean, Thai
 
-**Try Naver Translate, Oddcast Youdao**
+**Try Naver Translate, Oddcast, Youdao**
