@@ -1,8 +1,8 @@
 # ✅ High Quality API-based Services
 The following services are expected to function at all times and have automated tests
-* Google Cloud Text to Speech
-* Microsoft Azure
-* Forvo
+* [[Google Cloud Text to Speech|Google Cloud Text to Speech]]: automated TTS including neural-network trained voices
+* [[Microsoft Azure Text to Speech|Microsoft Azure Text to Speech]]: automated TTS including neural-network trained voices
+* [[Forvo Pronunciation Dictionary|Forvo Pronunciation Dictionary]]: crowd-sourced dictionary with pronunciations from a wide selection of languages
 # ✅ Services which are known to work and have automated tests
 * Naver Translate (English, Japanese, Korean)
 * Youdao (English, Japanese)
