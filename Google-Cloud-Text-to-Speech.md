@@ -1,3 +1,9 @@
+Google Cloud TTS is a high quality Text to Speech paid service which includes some Neural Network voices (marked as _WaveNet_).
+
+# Supported Voices
+please open an issue if you find that we are missing some voices
+https://cloud.google.com/text-to-speech/docs/voices
+
 # API Keys
 
 Google Cloud TTS is a paid service and requires an API key.
