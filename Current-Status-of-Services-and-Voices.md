@@ -4,7 +4,7 @@ The following services are expected to function at all times and have automated 
 * [[Microsoft Azure Text to Speech|Microsoft Azure Text to Speech]]: automated TTS including neural-network trained voices
 * [[Forvo Pronunciation Dictionary|Forvo Pronunciation Dictionary]]: crowd-sourced dictionary with pronunciations from a wide selection of languages
 # ✅ Services which are known to work and have automated tests
-* Naver Translate (English, Japanese, Korean)
+* Naver Translate (English, Japanese, Korean. Note: chinese currently broken)
 * Youdao (English, Japanese)
 * Oxford (English)
 * Cambridge (British English, US English)
