@@ -10,6 +10,6 @@ https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/languag
 ## Key creation
 * Create account on https://portal.azure.com
 * Create a _Subscription_ which will have your billing information
-* Create a _Resource Group_
+* Create a _Resource Group_ under region _eastus_
 * Create a _Cognitive Service_ entry
 * In your _Cognitive Service_ entry, your API key can be found under _Resource Management -> Keys and Endpoint_
