@@ -24,3 +24,4 @@ If you require these services to be fixed, please comment on the associated issu
 * Fluency.NL (https://github.com/AwesomeTTS/awesometts-anki-addon/issues/20)
 * VoiceText (https://github.com/AwesomeTTS/awesometts-anki-addon/issues/33)
 * Wiktionary (https://github.com/AwesomeTTS/awesometts-anki-addon/issues/1)
+* Howjsay (https://github.com/AwesomeTTS/awesometts-anki-addon/issues/132)
