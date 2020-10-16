@@ -4,6 +4,7 @@ The following services are expected to function at all times and have automated 
 * [[Microsoft Azure Text to Speech|Microsoft Azure Text to Speech]]: automated TTS including neural-network trained voices
 * [[Naver Clova|Naver Clova]]: automated TTS for Korean, Japanese, Chinese, English, Spanish. Premium voice is a neural-network trained Korean voice
 * [[Forvo Pronunciation Dictionary|Forvo Pronunciation Dictionary]]: crowd-sourced dictionary with pronunciations from a wide selection of languages
+* FPT.AI Vietnamese TTS
 
 **Paid patreon fans have access to community shared API Keys on all of the above services** (https://www.patreon.com/lucw)
 # ✅ Services which are known to work and have automated tests
