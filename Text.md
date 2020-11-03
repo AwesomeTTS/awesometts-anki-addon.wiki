@@ -71,6 +71,8 @@ The "unicode" checkbox will enable some international functionality for the matc
 
 If you want to remove the matched text rather than substitute it, you can leave the second text input blank.
 
+If you want to substitute an abbrevation like 'Na+' to be read as 'Sodium', uncheck the *regex* checkbox.
+
 AwesomeTTS will run these rules in the order that you specify after all the simple rules have already run, and will normalize whitespace and ellipses before each rule is run.
 
 Other Notes
