@@ -27,7 +27,7 @@ For more information please see - https://cloud.google.com/docs/authentication/a
 
 The following API key can be still valid and can be used for testing as long as it doesn't exceed 300 requests per minute and 1 million characters monthly free tier.
 
-AIzaSyBm7NinfOuybtq-WWkcFMoiHHxMz60qxj0
+AIzaSyAa8yy0GdcGPHdtD083HiGGx_S0vMPScDM
 
 With the latest update it's also possible to use the Google API explorer key for a limited number of requests. For more information, please see https://github.com/kelciour/awesometts-anki-addon/pull/30
 
