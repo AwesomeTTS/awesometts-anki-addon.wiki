@@ -22,7 +22,7 @@ Follow these steps:
 4. Select either the Front, or the Back template
 5. remove any existing *<tts>* tag (that format is now obsolete)
 6. Click the *Add TTS* button at the bottom
-7. Select the preset you would like to use (or create a new preset). Note you can't just configure a service and voice without saving to a preset, you need a preset.
+7. Select the preset you would like to use (or create a new preset). Note you can't just configure a service and voice without saving to a preset, you need a preset. Note that you can pick a group also, it should appear below presets in the presets dropdown.
 8. On the right side, select the *Field* which should be pronounced
 9. In *Type*, select from the following option:
    * *Regular*: the field should be pronounced in its entirety
