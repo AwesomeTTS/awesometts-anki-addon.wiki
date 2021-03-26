@@ -11,3 +11,7 @@ AwesomeTTS has a debug logging feature which can help troubleshoot tricky issues
 7. Open Windows Explorer, enter **%TEMP%** in the address bar. You should see a file named **awesometts.log**. Paste the contents of the file when requested in an issue.
 
 # Mac
+1. Open terminal
+2. export AWESOMETTS_DEBUG_LOGGING=enable
+3. /Applications/Anki.app/Contents/MacOS/Anki
+4. you should see some logging output on the terminal
