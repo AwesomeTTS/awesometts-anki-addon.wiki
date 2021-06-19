@@ -7,8 +7,8 @@ Please open an issue if you find that we are missing voices.
 https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/language-support#text-to-speech
 
 # API Keys
-## Shared keys on Patreon
-Paid patreon fans have access to a shared Microsoft Azure TTS key: https://www.patreon.com/lucw
+## AwesomeTTS Plus
+AwesomeTTS Plus subscribers have access to a shared Microsoft Azure TTS key: https://languagetools.anki.study/awesometts-plus
 
 ## Key creation
 * Create an account on https://portal.azure.com
