@@ -10,8 +10,8 @@ https://cloud.google.com/text-to-speech/docs/voices
 
 Google Cloud TTS is a paid service and requires an API key.
 
-## Shared keys on Patreon
-Paid patreon fans have access to a shared Google Cloud TTS key: https://www.patreon.com/lucw
+## AwesomeTTS Plus
+AwesomeTTS Plus subscribers have access to a shared Google Cloud TTS key: https://languagetools.anki.study/awesometts-plus
 
 ## API key creation through Google Cloud Console
 
